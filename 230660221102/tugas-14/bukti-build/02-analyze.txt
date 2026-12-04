@@ -1,0 +1,6 @@
+Analyzing mantra_attendance1...                                 
+
+   info - 'value' is deprecated and shouldn't be used. Use initialValue instead. This will set the initial value for the form field. This feature was deprecated after v3.33.0-1.0.pre. Try replacing the use of the deprecated member with the replacement - lib\pages\halaman_utama_terintegrasi.dart:323:21 - deprecated_member_use
+  error - The name 'MyApp' isn't a class. Try correcting the name to match an existing class - test\widget_test.dart:16:35 - creation_with_non_type
+
+2 issues found. (ran in 2.4s)
